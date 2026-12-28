@@ -1,0 +1,708 @@
+
+/* =====================================
+   1. GENERAL STYLING
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: 'Superpop', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #f0efff;
+    background-image: url("../assests/backgroung-image.jpg");
+    background-size: 103% 103%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    text-align: center;
+    position: relative;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* =====================================
+   2. HEADER
+===================================== */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+    background-color: transparent;
+    box-shadow: 0 0 3px #8600bf;
+}
+
+header h2 {
+    color: #1b214f;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+}
+
+.logo-icon {
+    background-color: #8600bf;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* =====================================
+   3. NAVIGATION
+===================================== */
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.nav-links a {
+    color: #8600bf;
+    font-size: 16px;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+    background-color: #8600bf;
+    padding: 5px 10px;
+    border-radius: 12px;
+    color: white;
+    font-weight: 600;
+}
+
+/* =====================================
+   4. HERO SECTION
+===================================== */
+
+.hero {
+    width: 100%;
+    min-height: 500px;
+    background-color: #f6f5fc;
+    display: flex;
+    align-items: center;
+    padding: 50px 8%;
+
+    background-image: url("../assests/vending-machine.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 103% 103%;
+}
+
+.hero-content {
+    max-width: 600px;
+    color: #1b214f;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 span {
+    color: #8600bf;
+}
+
+.hero-content p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #1b214f;
+    margin-bottom: 30px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background-color: #8600bf;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.hero-btn:hover {
+    background-color: #600588;
+}
+
+/* =====================================
+   5. INSTRUCTIONS SECTION
+===================================== */
+
+.instructions {
+    padding: 65px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    color: #64748B;
+    font-size: 16px;
+}
+
+.instruction-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.instruction-card {
+    flex: 1;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    border: 1px solid #D8D2FF;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.step-icon {
+    background-color: #D8D2FF;
+    color: #8600bf;
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.instruction-card h3 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.instruction-card p {
+    color: #64748B;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+.instruction-card:hover {
+    transform: translateY(-10px);
+    transition: 0.3s;
+    box-shadow: 5px 7px 2px #D8D2FF;
+}
+
+/* =====================================
+   6. EXPLORE PRODUCTS
+===================================== */
+
+.explore-section {
+    text-align: center;
+    margin-top: 65px;
+    padding: 40px 20px;
+
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    border: 1px solid #D8D2FF;
+}
+
+.explore-section h2 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.explore-section p {
+    color: #64748B;
+    margin-bottom: 25px;
+}
+
+.explore-btn {
+    display: inline-block;
+    background-color: #8600bf;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.explore-btn:hover {
+    background-color: #600588;
+}
+
+/* =====================================
+   7. MACHINE SUMMARY POPUP
+===================================== */
+
+.summary-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(27, 33, 79, 0.65);
+
+    display: none;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 1000;
+    padding: 20px;
+}
+
+.summary-overlay.show {
+    display: flex;
+}
+
+.summary-popup {
+    background: white;
+    width: 100%;
+    max-width: 600px;
+    padding: 30px;
+    border-radius: 18px;
+
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+
+    animation: popupAnimation 0.3s ease;
+}
+
+@keyframes popupAnimation {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.summary-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+.summary-header h2 {
+    color: #1b214f;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.summary-header p {
+    color: #64748B;
+    font-size: 14px;
+}
+
+.close-icon {
+    border: none;
+    background: #f1e5f8;
+    color: #8600bf;
+    font-size: 25px;
+
+    width: 35px;
+    height: 35px;
+
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.close-icon:hover {
+    background: #8600bf;
+    color: white;
+}
+
+.summary-box {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.summary-card {
+    flex: 1;
+    padding: 25px 15px;
+
+    background: #faf7fc;
+    border: 1px solid #D8D2FF;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.summary-card h3 {
+    color: #333;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.summary-card h2 {
+    color: #8600bf;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.summary-card p {
+    color: #64748B;
+    font-size: 13px;
+}
+
+.close-btn {
+    display: block;
+    margin: 25px auto 0;
+    padding: 11px 35px;
+
+    background: #8600bf;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close-btn:hover {
+    background: #600588;
+}
+
+/* Administrator Reset */
+
+.admin-reset-section {
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #ddd;
+}
+
+.admin-reset-section p {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #555;
+}
+
+#reset-machine-btn {
+    width: 100%;
+    padding: 12px;
+
+    background: white;
+    color: #c0392b;
+
+    border: 1px solid #c0392b;
+    border-radius: 7px;
+
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#reset-machine-btn:hover {
+    background: #c0392b;
+    color: white;
+}
+
+/* =====================================
+   8. FLOATING WALLET BUTTON
+===================================== */
+
+.wallet-floating {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    z-index: 900;
+}
+
+.wallet-icon-btn {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 15px 22px;
+
+    background: #8600bf;
+    color: white;
+
+    border: none;
+    border-radius: 35px;
+
+    font-size: 17px;
+    cursor: pointer;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.wallet-icon-btn:hover {
+    background: #600588;
+}
+
+.wallet-icon-btn i {
+    font-size: 20px;
+}
+
+/* =====================================
+   9. WALLET POPUP
+===================================== */
+
+.wallet-overlay {
+    position: fixed;
+    inset: 0;
+
+    background: rgba(27, 33, 79, 0.65);
+
+    display: none;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+    z-index: 1100;
+}
+
+.wallet-overlay.show {
+    display: flex;
+}
+
+.wallet-popup {
+    background: white;
+
+    width: 100%;
+    max-width: 420px;
+
+    padding: 28px;
+    border-radius: 18px;
+
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+
+    animation: popupAnimation 0.3s ease;
+}
+
+.wallet-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+.wallet-header h2 {
+    color: #1b214f;
+    font-size: 22px;
+    margin-bottom: 7px;
+}
+
+.wallet-header p {
+    color: #64748B;
+    font-size: 13px;
+}
+
+.wallet-close {
+    background: #f1e5f8;
+    color: #8600bf;
+
+    border: none;
+    border-radius: 7px;
+
+    width: 32px;
+    height: 32px;
+
+    font-size: 23px;
+    cursor: pointer;
+}
+
+.wallet-close:hover {
+    background: #8600bf;
+    color: white;
+}
+
+/* Wallet Balance */
+
+.wallet-balance-card {
+    background: #f6effb;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.wallet-balance-card i {
+    color: #8600bf;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.wallet-balance-card p {
+    color: #64748B;
+    font-size: 14px;
+}
+
+.wallet-balance-card h2 {
+    color: #8600bf;
+    font-size: 35px;
+    margin-top: 10px;
+}
+
+/* Top-up Details */
+
+.wallet-topup-details {
+    text-align: left;
+    margin: 22px 0;
+}
+
+.wallet-topup-details p {
+    color: #64748B;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.wallet-topup-details h3 {
+    color: #1b214f;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+/* Top-up Button */
+
+.wallet-topup-btn {
+    width: 100%;
+    padding: 13px;
+
+    background: #8600bf;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.wallet-topup-btn:hover {
+    background: #600588;
+}
+
+.wallet-topup-btn:disabled {
+    background: #aaa;
+    cursor: not-allowed;
+}
+
+.wallet-status-message {
+    font-size: 13px;
+    margin-top: 12px;
+    color: #64748B;
+}
+
+/* =====================================
+   10. FOOTER
+===================================== */
+
+.footer {
+    background-color: transparent;
+    color: #1b214f;
+    text-align: center;
+    padding: 30px;
+    box-shadow: 0 0 3px #8600bf;
+}
+
+.footer h3 {
+    color: #8600bf;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    color: #1b214f;
+    margin-bottom: 10px;
+}
+
+.copyright {
+    font-size: 13px;
+}
+
+/* =====================================
+   11. RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 768px) {
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .header {
+        flex-wrap: wrap;
+        text-align: center;
+        justify-content: space-around;
+        gap: 10px;
+    }
+
+    .hero {
+        min-height: 55vh;
+        padding: 30px 6%;
+        background-image: none;
+        background-color: transparent;
+        justify-content: center;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .instruction-container {
+        flex-direction: column;
+    }
+
+    .instructions {
+        padding: 45px 6%;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .header,
+    .footer {
+        background-color: white;
+    }
+
+    .summary-popup {
+        padding: 22px 15px;
+    }
+
+    .summary-box {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .summary-card {
+        padding: 18px;
+    }
+
+    .wallet-floating {
+        right: 15px;
+        bottom: 15px;
+    }
+
+    .wallet-icon-btn {
+        padding: 12px 17px;
+        font-size: 14px;
+    }
+
+    .wallet-popup {
+        padding: 22px;
+    }
+}

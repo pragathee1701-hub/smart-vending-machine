@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SmartVend | Purchase</title>
+
+    <link rel="stylesheet" href="../purchase.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="shortcut icon"
+        href="../assests/credit-card.png"
+        type="image/x-icon">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+
+        <div class="logo">
+            <span class="logo-icon">SV</span>
+            <h2>SmartVend</h2>
+        </div>
+
+        <h2 class="page-heading">Complete Your Purchase</h2>
+
+    </header>
+    
+    <!-- SmartVend Toast Notification -->
+<div id="toast-notification" class="toast-notification">
+
+    <div class="toast-icon">
+        <i class="fa-solid fa-circle-check"></i>
+    </div>
+
+    <div class="toast-content">
+        <h4 id="toast-title">Purchase Successful!</h4>
+        <p id="toast-message"></p>
+        <div id="toast-balance"></div>
+    </div>
+
+    <button id="toast-close" type="button">
+        <i class="fa-solid fa-xmark"></i>
+    </button>
+
+</div>
+
+
+    
+<main class="payment-section">
+
+    <h2>Complete Your Purchase</h2>
+
+    <div class="payment-card">
+
+        <!-- Selected Product -->
+        <div id="Selected-product"></div>
+
+        <hr>
+
+        <!-- Virtual Wallet -->
+        <div class="wallet-container">
+
+            <div class="wallet-header">
+                <h3>My Virtual Wallet</h3>
+                <i class="fa-solid fa-wallet"></i>
+            </div>
+
+            <div class="wallet-balance">
+                <p>Available Balance</p>
+                <h2 id="wallet-balance">₹200</h2>
+                <p id="wallet-status"></p>
+            </div>
+
+            <!-- Top-up button -->
+            <div id="topup-section" style="display:none;">
+
+                <p id="topup-message">
+                    Your wallet balance is insufficient.
+                </p>
+
+                <button type="button" id="wallet-topup-btn">
+                    <i class="fa-solid fa-plus"></i>
+                    Top Up ₹100
+                </button>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <!-- Amount Input -->
+        <div class="amount-details">
+
+            <h3>Enter Product Amount</h3>
+
+            <p>
+                Enter the exact product price to continue.
+            </p>
+
+            <input
+                type="number"
+                id="payment-amount"
+                placeholder="Enter amount"
+                min="1"
+                step="1"
+                disabled
+            >
+
+            <p id="payment-status">
+                Waiting for payment...
+            </p>
+
+        </div>
+
+        <!-- Purchase Button -->
+        <div class="purchase-cancel-btn">
+
+            <button id="purchase-btn" disabled>
+                Confirm Purchase
+            </button>
+
+            <button id="cancel-btn">
+                Cancel
+            </button>
+
+        </div>
+
+    </div>
+
+</main>
+
+<!-- Purchase Result -->
+<div class="popup-overlay" id="success-popup">
+
+    <div class="popup-box">
+
+        <div class="popup-icon">
+            <i class="fa-solid fa-circle-check"></i>
+        </div>
+
+        <h2>Purchase Successful!</h2>
+
+        <p id="success-message">
+            Your purchase has been completed.
+        </p>
+
+        <div class="popup-details">
+
+            <div>
+                <span>Product</span>
+                <strong id="success-product"></strong>
+            </div>
+
+            <div>
+                <span>Amount Withdrawn</span>
+                <strong id="success-deducted"></strong>
+            </div>
+
+            <div>
+                <span>Remaining Wallet Balance</span>
+                <strong id="success-balance"></strong>
+            </div>
+
+        </div>
+
+        <div class="popup-buttons">
+            <button type="button" id="success-close">
+                Continue
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <h3>SmartVend</h3>
+
+        <p>Smart Shopping, Made Easy.</p>
+
+        <p class="copyright">
+            © 2026 SmartVend. All Rights Reserved.
+        </p>
+
+    </footer>
+<script src="../script/wallet.js"></script>
+   <script src="../script/purchase.js"></script>
+
+
+</body>
+
+</html>

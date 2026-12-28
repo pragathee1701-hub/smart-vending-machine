@@ -1,0 +1,256 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SmartVend | Home</title>
+    <link rel="shortcut icon" href="../assests/home (1).png" type="image/x-icon">
+
+    <link rel="stylesheet" href="../style/home.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Superpop&display=swap');
+</style>
+  <meta name="theme-color" content="#8600bf">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+
+        <div class="logo">
+            <span class="logo-icon">SV</span>
+            <h2>SmartVend</h2>
+        </div>
+
+        <nav class="nav-links">
+            <a href="#" class="active">
+                <i class="fa-sharp fa-solid fa-house"></i>
+                Home</a>
+            <a href="product.html">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Products</a>
+               <a href="#" id="summary">
+                <i class="fa-solid fa-chart-line"></i>
+                Machine Summary
+                </a>
+        </nav>
+
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>Smart Shopping,<br>
+                <span>Made Simple.</span>
+            </h1>
+
+            <p>
+                Discover your favourite snacks and drinks.
+                Choose your product, make your payment
+                and enjoy a convenient shopping experience.
+            </p>
+
+            <a href="product.html" class="hero-btn">
+                Explore Products →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Instructions Section -->
+    <section class="instructions">
+
+        <div class="section-heading">
+            <h2>How to Use SmartVend</h2>
+            <p>Follow these simple steps to purchase your favourite product.</p>
+        </div>
+
+
+        <div class="instruction-container">
+
+            <!-- Card 1 -->
+            <div class="instruction-card">
+
+                <div class="step-icon">01</div>
+
+                <h3>Choose Your Product</h3>
+
+                <p>
+                    Explore the available products
+                    and select your favourite item
+                    by clicking the Buy button.
+                </p>
+
+            </div>
+
+
+            <!-- Card 2 -->
+            <div class="instruction-card">
+
+                <div class="step-icon">02</div>
+
+                <h3>Make Your Payment</h3>
+
+                <p>
+                    Check the product price and
+                    insert the required amount
+                    using the available money buttons.
+                </p>
+
+            </div>
+
+
+            <!-- Card 3 -->
+            <div class="instruction-card">
+
+                <div class="step-icon">03</div>
+
+                <h3>Complete Your Purchase</h3>
+
+                <p>
+                    Once the payment is sufficient,
+                    your purchase will be completed
+                    successfully.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Explore Products Button -->
+        <div class="explore-section">
+
+            <h2>Ready to Shop?</h2>
+
+            <p>Explore our available snacks and drinks.</p>
+
+            <a href="product.html" class="explore-btn">
+                View Products →
+            </a>
+
+        </div>
+
+    </section>
+
+<div class="summary-overlay" id="summary-overlay">
+    <div class="summary-popup">
+
+        <div class="summary-header">
+            <div>
+                <h2>Machine Summary</h2>
+                <p>Overview of your SmartVend performance</p>
+            </div>
+
+            <button class="close-icon" id="close-summary">&times;</button>
+        </div>
+
+        <div class="summary-box">
+
+            <div class="summary-card">
+                <h3>Total Revenue</h3>
+                <h2 id="total-revenue">₹0</h2>
+                <p>Total revenue generated</p>
+            </div>
+
+            <div class="summary-card">
+                <h3>Successful Sales</h3>
+                <h2 id="successful-sales">0</h2>
+                <p>Completed purchases</p>
+            </div>
+
+        </div>
+
+        <!-- Administrator Reset Button -->
+        <div class="admin-reset-section">
+            <p>Administrator Controls</p>
+
+            <button id="reset-machine-btn">
+                <i class="fa-solid fa-rotate-left"></i>
+                Reset Machine
+            </button>
+        </div>
+
+        <button class="close-btn" id="close-summary-btn">Close</button>
+
+    </div>
+</div>
+
+<!-- Floating Wallet Button -->
+<div class="wallet-floating">
+    <button id="wallet-icon-btn" class="wallet-icon-btn">
+        <i class="fa-solid fa-wallet"></i>
+        <span id="home-wallet-balance">₹200</span>
+    </button>
+</div>
+<div class="wallet-overlay" id="wallet-overlay">
+
+    <div class="wallet-popup">
+
+        <div class="wallet-header">
+            <div>
+                <h2>My SmartVend Wallet</h2>
+                <p>Manage your virtual wallet</p>
+            </div>
+
+            <button id="close-wallet" class="wallet-close">
+                &times;
+            </button>
+        </div>
+
+        <div class="wallet-balance-card">
+
+            <i class="fa-solid fa-wallet"></i>
+
+            <p>Available Balance</p>
+
+            <h2 id="wallet-popup-balance">₹0</h2>
+
+        </div>
+
+        <div class="wallet-topup-details">
+            <p>Fixed Top-up Amount</p>
+            <h3>₹100</h3>
+            <p id="wallet-topup-message">
+                Add money to your virtual wallet.
+            </p>
+        </div>
+
+        <button id="wallet-topup-btn" class="wallet-topup-btn">
+            Top Up ₹100
+        </button>
+
+        <p id="wallet-status-message"></p>
+
+    </div>
+
+</div>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <h3>SmartVend</h3>
+
+        <p>Smart Shopping, Made Easy.</p>
+
+        <p class="copyright">
+            © 2026 SmartVend. All Rights Reserved.
+        </p>
+
+    </footer>
+<script src="../script/wallet.js"></script>
+    <script src="../script/home.js"></script>
+</body>
+
+</html>

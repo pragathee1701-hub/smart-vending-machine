@@ -1,0 +1,583 @@
+/* purchase.css */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Superpop', Arial, sans-serif;
+}
+
+body {
+    background: url("../assests/backgroung-image.jpg") center / cover fixed no-repeat;
+    background-size: 103% 103%;
+    color: #1b214f;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ==================== HEADER ==================== */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 8%;
+    background: rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(8px);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 50;
+    box-shadow: 0px 0px 3px #8600bf;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    background-color: #8600bf;
+    color: #ffffff;
+    padding: 8px 11px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+}
+
+.logo h2 {
+    color: #1b214f;
+    font-size: 1.3rem;
+}
+
+.header .page-heading {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #8600bf;
+    background: rgba(134, 0, 191, 0.1);
+    border: 1px solid rgba(134, 0, 191, 0.25);
+    padding: 6px 14px;
+    border-radius: 999px;
+}
+
+/* ==================== MAIN SECTION ==================== */
+.payment-section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 100px 20px 40px;
+    gap: 22px;
+}
+
+.payment-section > h2 {
+    font-size: 1.65rem;
+    font-weight: 700;
+    color: #1b214f;
+    text-align: center;
+}
+
+/* ==================== MAIN CARD ==================== */
+.payment-card {
+    width: 480px;
+    max-width: 100%;
+    background: rgba(255, 255, 255, 0.96);
+    padding: 28px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(27, 33, 79, 0.12);
+    border: 1px solid rgba(134, 0, 191, 0.15);
+}
+
+.payment-card hr {
+    border: none;
+    border-top: 1px solid #ece6f2;
+    margin: 18px 0;
+}
+
+/* ==================== SELECTED PRODUCT ==================== */
+#Selected-product {
+    width: 100%;
+}
+
+.selectedproduct-details,
+#Selected-product > div {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 18px;
+}
+
+#Selected-product img {
+    width: 78px;
+    height: 78px;
+    object-fit: contain;
+    border: 1.5px solid #8600bf;
+    border-radius: 12px;
+    padding: 6px;
+    background: #ffffff;
+    flex-shrink: 0;
+}
+
+.product-details {
+    text-align: left;
+}
+
+.product-details h3,
+#Selected-product h3 {
+    color: #1b214f;
+    font-size: 1.15rem;
+    margin-bottom: 4px;
+}
+
+.product-details h2,
+#Selected-product h2 {
+    color: #8600bf;
+    font-size: 1.35rem;
+    margin-bottom: 4px;
+}
+
+.product-details p,
+#Selected-product p {
+    font-size: 13px;
+    color: #64748b;
+}
+
+/* ==================== VIRTUAL WALLET ==================== */
+.wallet-container {
+    background: #faf7fd;
+    border: 1px solid #e1d5eb;
+    border-radius: 12px;
+    padding: 16px 18px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.wallet-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.wallet-header i {
+    order: -1;
+    color: #8600bf;
+    font-size: 1.1rem;
+}
+
+.wallet-header h3 {
+    color: #1b214f;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.wallet-balance {
+    text-align: right;
+}
+
+.wallet-balance p {
+    font-size: 12px;
+    color: #64748b;
+}
+
+.wallet-balance h2#wallet-balance {
+    color: #8600bf;
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-top: 2px;
+}
+
+#wallet-status {
+    font-size: 12px;
+    margin-top: 3px;
+    font-weight: 600;
+}
+
+/* Top-Up Section (Toggled by JS when balance is low) */
+#topup-section {
+    width: 100%;
+    margin-top: 8px;
+    padding-top: 12px;
+    border-top: 1px dashed #d7bce9;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+#topup-message {
+    font-size: 13px;
+    color: #dc3545;
+    font-weight: 600;
+}
+
+#wallet-topup-btn {
+    background: #8600bf;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: background 0.2s;
+}
+
+#wallet-topup-btn:hover {
+    background: #650090;
+}
+
+/* ==================== AMOUNT INPUT ==================== */
+.amount-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.amount-details h3 {
+    grid-column: 1 / -1;
+    color: #1b214f;
+    font-size: 1rem;
+}
+
+.amount-details > p:first-of-type {
+    grid-column: 1 / -1;
+    font-size: 13px;
+    color: #64748b;
+    margin-top: -6px;
+    margin-bottom: 4px;
+}
+
+#payment-amount {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1.5px solid #d7bce9;
+    border-radius: 10px;
+    font-size: 14px;
+    color: #1b214f;
+    background: #ffffff;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+#payment-amount:focus {
+    border-color: #8600bf;
+}
+
+#payment-amount:disabled {
+    background: #f3eff7;
+    color: #94a3b8;
+    cursor: not-allowed;
+}
+
+#payment-status {
+    min-height: 45px;
+    padding: 10px 12px;
+    background: #faf7fd;
+    border: 1px dashed #d7bce9;
+    border-radius: 10px;
+    font-size: 13px;
+    color: #64748b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* ==================== ACTION BUTTONS ==================== */
+.purchase-cancel-btn {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+#purchase-btn,
+#cancel-btn {
+    padding: 12px 14px;
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+#purchase-btn:active,
+#cancel-btn:active {
+    transform: scale(0.99);
+}
+
+/* Cancel on Left, Confirm Purchase on Right */
+#cancel-btn {
+    order: 1;
+    background: #fee2e2;
+    color: #dc3545;
+}
+
+#cancel-btn:hover {
+    background: #fecaca;
+}
+
+#purchase-btn {
+    order: 2;
+    background: #8600bf;
+    color: #ffffff;
+}
+
+#purchase-btn:hover:not(:disabled) {
+    background: #650090;
+}
+
+#purchase-btn:disabled {
+    background: #cbd5e1;
+    color: #64748b;
+    cursor: not-allowed;
+}
+
+/* ==================== PURCHASE POPUP ==================== */
+.popup-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.65);
+    backdrop-filter: blur(4px);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 15px;
+}
+
+.popup-box {
+    background: #ffffff;
+    width: 100%;
+    max-width: 420px;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+    animation: popupOpen 0.25s ease;
+}
+
+@keyframes popupOpen {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.popup-icon {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 15px;
+    background: #f3e8ff;
+    color: #8600bf;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 28px;
+}
+
+.popup-box h2 {
+    color: #1b214f;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.popup-box > p {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+
+.popup-details {
+    background: #faf7fd;
+    border: 1px solid #e1d5eb;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 22px;
+}
+
+.popup-details div {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 9px 0;
+    border-bottom: 1px solid #e2d5ed;
+    font-size: 14px;
+}
+
+.popup-details div:last-child {
+    border-bottom: none;
+}
+
+.popup-details span {
+    color: #64748b;
+}
+
+.popup-details strong {
+    color: #1b214f;
+}
+
+.popup-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.popup-buttons button,
+#success-close {
+    flex: 1;
+    padding: 12px 16px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    background: #8600bf;
+    color: #ffffff;
+    transition: background 0.2s;
+}
+
+.popup-buttons button:hover,
+#success-close:hover {
+    background: #650090;
+}
+/* Toast Notification */
+
+.toast-notification {
+    position: fixed;
+    top: 90px;
+    right: 25px;
+    width: 340px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 18px;
+    background: #ffffff;
+    border-left: 5px solid #16a34a;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+    z-index: 10000;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateX(120%);
+    transition: 0.35s ease;
+}
+
+.toast-notification.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0);
+}
+
+.toast-icon {
+    color: #16a34a;
+    font-size: 25px;
+}
+
+.toast-content {
+    flex: 1;
+}
+
+.toast-content h4 {
+    margin: 0 0 6px;
+    color: #173b68;
+}
+
+.toast-content p {
+    margin: 0 0 8px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+#toast-balance {
+    padding: 8px;
+    background: #eff6ff;
+    border-radius: 7px;
+    color: #1d4ed8;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+#toast-close {
+    border: none;
+    background: transparent;
+    color: #64748b;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+@media (max-width: 480px) {
+    .toast-notification {
+        width: calc(100% - 40px);
+        right: 20px;
+    }
+}
+/* ==================== FOOTER ==================== */
+.footer {
+    background-color: transparent;
+    color: #8600bf;
+    text-align: center;
+    padding: 24px 20px;
+    box-shadow: 0px 0px 3px #8600bf;
+}
+
+.footer h3 {
+    margin-bottom: 6px;
+}
+
+.footer p {
+    color: #1b214f;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.copyright {
+    font-size: 13px;
+    color: #64748b;
+}
+
+/* ==================== RESPONSIVE ==================== */
+@media (max-width: 650px) {
+    .header {
+        padding: 15px 5%;
+    }
+
+    .header .page-heading {
+        display: none;
+    }
+
+    .payment-card {
+        padding: 20px 16px;
+    }
+
+    .amount-details,
+    .purchase-cancel-btn {
+        grid-template-columns: 1fr;
+    }
+
+    #cancel-btn {
+        order: 2;
+    }
+
+    #purchase-btn {
+        order: 1;
+    }
+}
