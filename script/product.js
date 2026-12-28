@@ -8,84 +8,84 @@ let products = [
         id: 1,
         name: "Coca Cola",
         price: 40,
-        image: "../assests/cocacola.jpg",
+        image: "assests/cocacola.jpg",
         stock: 20
     },
     {
         id: 2,
         name: "Lays Chips",
         price: 20,
-        image: "../assests/potatao-chips.jpg",
+        image: "assests/potatao-chips.jpg",
         stock: 10
     },
     {
         id: 3,
         name: "Chocolate",
         price: 30,
-        image: "../assests/chocolate.jpg",
+        image: "assests/chocolate.jpg",
         stock: 0
     },
     {
         id: 4,
         name: "Orange Juice",
         price: 50,
-        image: "../assests/juice-orange.webp",
+        image: "assests/juice-orange.webp",
         stock: 15
     },
     {
         id: 5,
         name: "Cup Cake",
         price: 20,
-        image: "../assests/cupcake.jpg",
+        image: "assests/cupcake.jpg",
         stock: 13
     },
     {
         id: 6,
         name: "Fanta",
         price: 20,
-        image: "../assests/fanta.jpg",
+        image: "assests/fanta.jpg",
         stock: 10
     },
     {
         id: 7,
         name: "Good day ",
         price: 20,
-        image: "../assests/goodday.jpg",
+        image: "assests/goodday.jpg",
         stock: 1
     },
     {
         id: 8,
         name: "7 UP",
         price: 10,
-        image: "../assests/7up.jpg",
+        image: "assests/7up.jpg",
         stock: 20
     },
     {
         id: 9,
         name: "Bingo",
         price: 10,
-        image: "../assests/bingo-original.webp",
+        image: "assests/bingo-original.webp",
         stock: 10
     },
     {
         id: 10,
         name: "Choco Waffle",
         price: 50,
-        image: "../assests/light-crunchy-waffle-chips.jpg",
+        image: "assests/light-crunchy-waffle-chips.jpg",
         stock: 17
     },
     {
         id: 11,
         name: "Dal Crysp",
         price: 30,
-        image: "../assests/dal-chrysp.jpg",
+        image: "assests/dal-chrysp.jpg",
         stock: 17
     },
     {
         id: 12,
         name: "Bourbon",
         price: 40,
-        image: "../assests/bourbon.jpeg",
+        image: "assests/bourbon.jpeg",
         stock: 0
     }
 ];
